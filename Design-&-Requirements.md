@@ -4,15 +4,15 @@ Specifically focusing on creating a rhythm game with tooling for users to create
 The software will be designed to communicate directly with the hardware, using assembly language.
 # Requirements
 ## Functional Requirements
-* Display Output: The software must display visual content on either one or both NDS screen(s)
-* Audio Playback: The software must play audio through the device’s speakers.
-* User Interaction (Stretch Goal): Respond to user inputs (e.g., button presses or touchscreen interaction) by altering the visual output.
-* Rhythm Game Mechanics (Further Stretch Goal): Make a simple rhythm game with functionalities like matching inputs to audio cues.
+* **Display Output:** The software must display visual content on either one or both NDS screen(s)
+* **Audio Playback:** The software must play audio through the device’s speakers.
+* **User Interaction (Stretch Goal):** Respond to user inputs (e.g., button presses or touchscreen interaction) by altering the visual output.
+* **Rhythm Game Mechanics (Further Stretch Goal):** Make a simple rhythm game with functionalities like matching inputs to audio cues.
 ## Non-Functional Requirements
-* Responsiveness: Immediate feedback to user inputs.
-* Compatibility: Runs well on the NDS and NDS Lite hardware, as well as on an emulator.
-* Scalability: Code architecture should be made in a scalable way so stuff can be added without significant restructuring.
-* User Experience: Users should be able to interact with tools in some way.
+* **Responsiveness:** Immediate feedback to user inputs.
+* **Compatibility:** Runs well on the NDS and NDS Lite hardware, as well as on an emulator.
+* **Scalability:** Code architecture should be made in a scalable way so stuff can be added without significant restructuring.
+* **User Experience:** Users should be able to interact with tools in some way.
 # Screen Designs, Flow & Storyboards
 ## Graphics, Audio & Input Screen Designs
 ![SoftwareDesign drawio (11)](https://github.com/AmyE123/CT6TARPS/assets/55834601/37850681-479a-4028-9039-ca3eae781a1b)
